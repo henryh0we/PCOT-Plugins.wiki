@@ -55,7 +55,8 @@ I am always happy to assist with expanding this set of plugins, if required.
 
 * Increase variety of data dumping (add `.json` etc.)
 * Rework Selecting of points:
-Currently points are selected after rectification. This could be improved upon by allowing the points to be added to the image before rectification, and then the ROIs coordinate is adjusted to its new position within the rectified image.
+Currently points are selected after rectification. This could be improved upon by allowing the points to be added to the image before rectification, and then the ROIs coordinates can be adjusted to its new position within the rectified image as part of the rectification plugin.
+* Currently the plugins only work with data that I have gathered for AUPE. There will need to be some work carried out to allow the program to take camera data from different sources.
 
 
 
